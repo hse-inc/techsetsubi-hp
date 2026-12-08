@@ -23,7 +23,7 @@
 .about__photo, .media__img, .company__photo, .row__img { position: relative; }
 .about__photo img, .media__img img, .company__photo img, .duo__photo img, .row__img img { width: 100%; height: 100%; object-fit: cover; }
 
-.fv { position: relative; margin-top: var(--header-h); height: min(64svh, 520px); min-height: 380px; overflow: hidden; color: var(--c-on-photo); background: var(--c-base); }
+.fv { position: relative; margin-top: var(--header-h); height: calc(100svh - var(--header-h)); min-height: 480px; overflow: hidden; color: var(--c-on-photo); background: var(--c-base); }
 .fv__photos { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; }
 .fv__side { position: relative; overflow: hidden; }
 .fv__side img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: translateY(-100%); visibility: hidden; transition: transform 1.3s var(--ease), visibility 0s 1.3s; }      
@@ -49,7 +49,7 @@ body:has(.loading) .fv { --fv-t0: calc(var(--loading-dur) + 0.35s); }
 @keyframes fv-rise { from { opacity: 0; transform: translateY(40%); } to { opacity: 1; transform: none; } }
 @keyframes fv-in { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: none; } }
 @media (min-width: 960px) {
-  .fv { height: calc(100svh - var(--header-h)); min-height: 560px; max-height: 980px; }
+  .fv { min-height: 560px; max-height: 980px; }
 }
 @media (prefers-reduced-motion: reduce) {
   .fv__side img { transition: none; }
@@ -132,10 +132,10 @@ body:has(.loading) .fv { --fv-t0: calc(var(--loading-dur) + 0.35s); }
 .fv__arrow::before { transform: rotate(40deg); }
 .fv__arrow::after { transform: rotate(-40deg); }
 @media (hover: hover) { .fv__more:hover { background: var(--c-base); color: var(--c-ink); } .fv__more:hover .fv__arrow { transform: translateX(6px); } }
-@media (max-width: 959px) { .fv__more { bottom: 20px; font-size: 14px; padding: 8px 14px; } }
+@media (max-width: 959px) { .fv__more { bottom: calc(var(--bar-h) + 16px); font-size: 14px; padding: 8px 14px; } }
 
 .fv__side--l img:nth-child(1) { object-position: 50% 10%; }
-@media (max-width: 959px) { .fv__side--r img:nth-child(1) { object-position: 0% 50%; } .fv__body { padding-top: 96px; } }   
+@media (max-width: 959px) { .fv__side--r img:nth-child(1) { object-position: 28% 50%; } .fv__body { padding-top: 96px; } }   
 
 .sec__more { margin-top: var(--sp-g); display: flex; justify-content: flex-end; }
 @media (max-width: 959px) { .vtxt { display: none; } }
