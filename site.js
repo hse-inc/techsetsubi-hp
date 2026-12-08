@@ -3,7 +3,10 @@
   if (loading) {
     let seen = false;
     try { seen = sessionStorage.getItem('kit-loading') === '1'; sessionStorage.setItem('kit-loading', '1'); } catch (e) { /* 保存できない設定でも動く */ }
-    if (window.__kitCheck || seen || matchMedia('(prefers-reduced-motion: reduce)').matches) loading.remove();
+    const top = location.href.replace(/[?#].*$/, '').replace(/index\.html$/, '');
+    const ref = document.referrer.replace(/[?#].*$/, '');
+    const fromSub = ref.startsWith(top) && ref !== top;
+    if (window.__kitCheck || (seen && fromSub) || matchMedia('(prefers-reduced-motion: reduce)').matches) loading.remove();
   }
 
   const header = document.querySelector('.header');
