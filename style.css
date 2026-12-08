@@ -12,8 +12,8 @@
   .nav__list a:hover .nav__t::after { opacity: 1; transform: none; }
 }
 
-body { padding-bottom: var(--bar-h); }
 .cta-bar { position: fixed; inset: auto 0 0; z-index: 40; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0 6px 6px; }
+.footer { padding-bottom: var(--bar-h); }   
 .cta-bar__btn { display: grid; place-items: center; height: calc(var(--bar-h) - 6px); color: var(--c-base); font-size: 15px; font-weight: 700; letter-spacing: 0.08em; transition: filter 0.3s var(--ease); }
 .cta-bar__btn--dark { background: var(--c-accent); }
 .cta-bar__btn--red { background: var(--c-sub-deep); }
@@ -147,4 +147,4 @@ body:has(.loading) .fv { --fv-t0: calc(var(--loading-dur) + 0.3s); }
 .sec__more { margin-top: var(--sp-g); display: flex; justify-content: flex-end; }
 @media (max-width: 959px) { .vtxt { display: none; } }
 
-.works .ttl__en { font-family: var(--ff-hand); font-weight: 400; letter-spacing: 0; }
+.about .ttl__en, .service .ttl__en, .works .ttl__en { font-family: var(--ff-hand); font-weight: 400; letter-spacing: 0; }
