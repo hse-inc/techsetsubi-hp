@@ -26,11 +26,11 @@
 .fv { position: relative; margin-top: var(--header-h); height: calc(100svh - var(--header-h)); min-height: 480px; overflow: hidden; color: var(--c-on-photo); background: var(--c-base); }
 .fv__photos { position: absolute; inset: 0; display: grid; grid-template-columns: 1fr 1fr; }
 .fv__side { position: relative; overflow: hidden; }
-.fv__side img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: translateY(-100%); visibility: hidden; transition: transform 1.3s var(--ease), visibility 0s 1.3s; }      
-.fv__side--r img { transform: translateY(100%); }   
-.fv__side img.is-cur { transform: none; visibility: visible; transition: transform 1.3s var(--ease), visibility 0s; }
-.fv__side--l img.is-out { transform: translateY(100%); }
-.fv__side--r img.is-out { transform: translateY(-100%); }
+.fv__side img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform: translateY(-100%) scale(1.12); visibility: hidden; transition: transform var(--fv-roll) var(--ease-roll), visibility 0s var(--fv-roll); }      
+.fv__side--r img { transform: translateY(100%) scale(1.12); }   
+.fv__side img.is-cur { transform: none; visibility: visible; transition: transform var(--fv-roll) var(--ease-roll), visibility 0s; }
+.fv__side--l img.is-out { transform: translateY(100%) scale(1.12); }
+.fv__side--r img.is-out { transform: translateY(-100%) scale(1.12); }
 .fv__side img.no-tr { transition: none; }
 .fv__side--l img:nth-child(-n+2) { object-position: 50% 22%; }   
 .fv__side--l img:nth-child(3) { object-position: 50% 30%; }

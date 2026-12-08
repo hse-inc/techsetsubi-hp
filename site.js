@@ -68,7 +68,6 @@
   if (window.__kitCheck) document.documentElement.classList.add('is-check');
   const sides = [...document.querySelectorAll('.fv__side')];
   if (sides.length && !window.__kitCheck && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-    let turn = 0;
     const next = (side) => {
       const imgs = [...side.querySelectorAll('img')];
       const i = imgs.findIndex((im) => im.classList.contains('is-cur'));
@@ -78,6 +77,6 @@
       nx.classList.add('is-cur');
     };
     const lead = document.querySelector('.loading') ? 5200 : 2400;
-    setTimeout(() => setInterval(() => { next(sides[turn % sides.length]); turn++; }, 3500), lead);
+    setTimeout(() => setInterval(() => sides.forEach(next), 4500), lead);
   }
 })();
