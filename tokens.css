@@ -28,6 +28,7 @@
   --ff-body: "Noto Sans JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
   --ff-en: "Oswald", "Arial Narrow", sans-serif;
   --ff-min: var(--ff-body);   
+  --ff-hand: "Kaushan Script", cursive;   
   --ff-alt: "Dela Gothic One", var(--ff-body);   
   
 

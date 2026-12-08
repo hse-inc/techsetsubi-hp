@@ -62,4 +62,18 @@
 
   document.querySelectorAll('form[data-todo]').forEach((f) => f.addEventListener('submit', (e) => e.preventDefault()));
 
+  if (window.__kitCheck) document.documentElement.classList.add('is-check');
+  const sides = [...document.querySelectorAll('.fv__side')];
+  if (sides.length && !window.__kitCheck && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    let turn = 0;
+    const next = (side) => {
+      const imgs = [...side.querySelectorAll('img')];
+      const i = imgs.findIndex((im) => im.classList.contains('is-cur'));
+      const cur = imgs[i], nx = imgs[(i + 1) % imgs.length];
+      nx.classList.add('no-tr'); nx.classList.remove('is-out'); void nx.offsetWidth; nx.classList.remove('no-tr');
+      cur.classList.remove('is-cur'); cur.classList.add('is-out');
+      nx.classList.add('is-cur');
+    };
+    setTimeout(() => setInterval(() => { next(sides[turn % sides.length]); turn++; }, 3500), 2600);
+  }
 })();
