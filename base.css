@@ -255,9 +255,12 @@ select.field__input {
   .footer__nav { grid-template-columns: repeat(3, max-content); }
 }
 
-.loading { position: fixed; inset: 0; z-index: 90; display: grid; place-items: center; background: var(--c-base); pointer-events: none; animation: loading-out 0.8s var(--ease) var(--loading-dur) forwards; }
-.loading__logo { width: min(220px, 56vw); animation: loading-in 0.9s var(--ease) both; }
-@keyframes loading-out { to { opacity: 0; visibility: hidden; } }
+.loading { position: fixed; inset: 0; z-index: 90; display: grid; background: var(--c-base); pointer-events: none; animation: loading-out 0.7s var(--ease) var(--loading-dur) forwards; }
+
+.loading__in { display: grid; place-items: center; padding-inline: var(--gutter); background: var(--c-sub-deep); color: var(--c-on-photo); text-align: center; animation: loading-band 0.6s var(--ease) 0.1s both; }
+.loading__catch { font-weight: 700; font-size: clamp(20px, 2.6vw, 40px); line-height: 1.6; letter-spacing: 0.14em; animation: loading-in 0.8s var(--ease) 0.5s both; }
+@keyframes loading-band { from { clip-path: inset(0 100% 0 0); } to { clip-path: inset(0 0 0 0); } }
+@keyframes loading-out { from { clip-path: inset(0 0 0 0); } to { clip-path: inset(0 0 0 100%); visibility: hidden; } }
 @keyframes loading-in { from { opacity: 0; transform: translateY(12px); } }
 @media (prefers-reduced-motion: reduce) { .loading { display: none; } }
 

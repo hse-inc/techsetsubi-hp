@@ -70,7 +70,7 @@
   
   --ease: cubic-bezier(0.22, 1, 0.36, 1);
   --dur-rv: 0.9s;
-  --loading-dur: 1.4s;   
+  --loading-dur: 2.2s;   
 }
 @media (min-width: 960px) {
   :root {

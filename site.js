@@ -74,6 +74,7 @@
       cur.classList.remove('is-cur'); cur.classList.add('is-out');
       nx.classList.add('is-cur');
     };
-    setTimeout(() => setInterval(() => { next(sides[turn % sides.length]); turn++; }, 3500), 2600);
+    const lead = document.querySelector('.loading') ? 4800 : 2400;
+    setTimeout(() => setInterval(() => { next(sides[turn % sides.length]); turn++; }, 3500), lead);
   }
 })();
