@@ -23,6 +23,10 @@
   --c-shade-side: rgba(20, 20, 22, 0.78);
   --c-shade-text: rgba(20, 20, 22, 0.7);   
   --c-shade-text-2: rgba(20, 20, 22, 0.6);
+  --c-dot: rgba(200, 57, 47, 0.16);   
+  --c-shade-hero: rgba(20, 20, 22, 0.72);   
+  --c-shade-mid: rgba(20, 20, 22, 0.3);
+  --c-blob: #fbe3e1;   
   --c-ph-1: #e4e4e4;
   --c-ph-2: #b5b5b5;
 
