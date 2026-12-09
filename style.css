@@ -226,3 +226,5 @@ body:has(.loading) .fv { --fv-t0: calc(var(--loading-dur) + 0.35s); }
 @media (max-width: 959px) { .vtxt { display: none; } }
 
 .about .ttl__en, .service .ttl__en, .works .ttl__en, .ttl--hand .ttl__en { font-family: var(--ff-hand); font-weight: 400; letter-spacing: 0; }   
+
+.drawer .hd-cta__btn:not(.hd-cta__btn--line) { border-color: var(--c-base); background: var(--c-base); color: var(--c-sub-deep); }
