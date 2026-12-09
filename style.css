@@ -121,9 +121,12 @@ body:has(.loading) .fv { --fv-t0: calc(var(--loading-dur) + 0.35s); }
 .sec--pale { background: var(--c-pale); }
 .sec--pale, .msg, .outline, .guide { overflow: hidden; }
 .sec > .wrap { position: relative; z-index: 1; }
-.msg__in { display: grid; gap: var(--sp-b); max-width: 46em; }
+.msg__in { display: grid; gap: var(--sp-b); justify-items: start; }   
+.msg__in > * { max-width: 46em; }
+.sub-hero__photo--up img { object-position: 50% 12%; }   
+@media (min-width: 960px) { .about__in--sub { padding-left: 0; align-items: center; } }   
 .msg__lead { font-weight: 700; font-size: clamp(22px, 2.4vw, 34px); line-height: 1.6; letter-spacing: 0.08em; }
-.msg__sign { justify-self: end; font-weight: 700; letter-spacing: 0.12em; }
+.msg__sign { justify-self: start; font-weight: 700; letter-spacing: 0.12em; }
 .outline__in { display: grid; gap: var(--sp-g); }
 .info__list { display: grid; gap: 4px; }
 .info__list li { display: grid; grid-template-columns: auto 1fr; }
