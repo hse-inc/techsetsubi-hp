@@ -21,6 +21,8 @@
   --c-vtxt-photo: rgba(255, 255, 255, 0.16);   
   --c-shade-band: rgba(20, 20, 22, 0.6);   
   --c-shade-side: rgba(20, 20, 22, 0.78);
+  --c-shade-text: rgba(20, 20, 22, 0.7);   
+  --c-shade-text-2: rgba(20, 20, 22, 0.6);
   --c-ph-1: #e4e4e4;
   --c-ph-2: #b5b5b5;
 

@@ -138,9 +138,9 @@ h1, h2, h3, p { margin: 0; font-weight: inherit; }
   place-items: center;
   min-height: 44px;
   padding-inline: 22px;
-  border: 1px solid var(--c-sub);
-  border-radius: 999px;
-  background: var(--c-sub);
+  border: 2px solid var(--c-sub-deep);
+  border-radius: 0;   
+  background: var(--c-sub-deep);
   color: var(--c-base);
   font-size: var(--fs-label);
   font-weight: 700;
