@@ -217,7 +217,7 @@ html.is-locked { overflow: hidden; }
 .form { display: grid; gap: var(--sp-b); }
 .field { display: grid; gap: var(--sp-1); }
 .field__label { display: flex; align-items: center; gap: 10px; font-weight: 700; letter-spacing: 0.06em; }
-.field__req { padding: 2px 8px; border-radius: 4px; background: var(--c-sub); color: var(--c-base); font-size: var(--fs-small); font-weight: 500; line-height: 1.6; }
+.field__req { padding: 2px 8px; border-radius: 4px; background: var(--c-sub-deep);    color: var(--c-base); font-size: var(--fs-small); font-weight: 500; line-height: 1.6; }
 .field__input {
   width: 100%;
   min-height: 52px;

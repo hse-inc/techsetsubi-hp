@@ -6,10 +6,11 @@
 .header--solid .menu-btn { background: none; }   
 .header--solid .menu-btn span { width: 26px; height: 2px; background: var(--c-ink); }   
 .nav__t { position: relative; display: inline-block; }
-.nav__t::after { content: attr(data-alt); position: absolute; inset: 0; display: grid; place-items: center; white-space: nowrap; font-family: var(--ff-alt); font-weight: 400; letter-spacing: 0.02em; color: var(--c-sub-deep); opacity: 0; transform: translateY(6px); transition: opacity 0.3s var(--ease), transform 0.3s var(--ease); }
+.nav__t::after { content: ""; position: absolute; left: 0; right: 0; bottom: -4px; height: 2px; background: var(--c-sub-deep); transform: scaleX(0); transform-origin: right; transition: transform 0.35s var(--ease); }   
+.nav__t { transition: color 0.3s var(--ease); }
 @media (hover: hover) {
-  .nav__list a:hover .nav__t { color: transparent; }
-  .nav__list a:hover .nav__t::after { opacity: 1; transform: none; }
+  .nav__list a:hover .nav__t { color: var(--c-sub-deep); }
+  .nav__list a:hover .nav__t::after { transform: scaleX(1); transform-origin: left; }
 }
 
 .cta-bar { position: fixed; inset: auto 0 0; z-index: 40; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 0 6px 6px; }
